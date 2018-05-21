@@ -1,10 +1,10 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2018-04-01" view-index="0" gantt-divider-location="428" resource-divider-location="300" version="2.8.7" locale="ja_JP">
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2018-05-01" view-index="0" gantt-divider-location="428" resource-divider-location="300" version="2.8.7" locale="ja_JP">
     <description/>
-    <view zooming-state="default:10" id="gantt-chart">
-        <field id="tpd3" name="名前" width="225" order="0"/>
-        <field id="tpd4" name="開始日" width="100" order="1"/>
-        <field id="tpd5" name="終了日" width="99" order="2"/>
-        <option id="color.recent"><![CDATA[#0000ff #000000 #ff0000 #00ff00]]></option>
+    <view zooming-state="default:8" id="gantt-chart">
+        <field id="tpd3" name="名前" width="217" order="0"/>
+        <field id="tpd4" name="開始日" width="96" order="1"/>
+        <field id="tpd5" name="終了日" width="96" order="2"/>
+        <option id="color.recent"><![CDATA[#ff0000 #000000 #0000ff #00ff00]]></option>
     </view>
     <view id="resource-table">
         <field id="0" name="名前" width="210" order="0"/>
@@ -34,93 +34,73 @@
             <taskproperty id="tpd8" name="coordinator" type="default" valuetype="text"/>
             <taskproperty id="tpd9" name="predecessorsr" type="default" valuetype="text"/>
         </taskproperties>
-        <task id="107" name="卒研グループウェア開発" meeting="false" start="2018-05-07" duration="210" complete="2" expand="true">
-            <task id="209" name="プロジェクト全体の管理" color="#8cb6ce" meeting="false" start="2018-05-07" duration="1" complete="0" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true"/>
-            <task id="111" name="要件管理" color="#000000" meeting="false" start="2018-05-07" duration="34" complete="17" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
-                <task id="112" name="コンセプトシート作成" color="#0000ff" meeting="false" start="2018-05-07" duration="9" complete="50" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true"/>
-                <task id="113" name="要求仕様の作成" color="#0000ff" meeting="false" start="2018-05-17" duration="8" complete="0" thirdDate="2018-05-14" thirdDate-constraint="0" expand="true">
-                    <depend id="116" type="2" difference="0" hardness="Strong"/>
+        <task id="293" name="卒研グループウェア開発" meeting="false" start="2018-05-07" duration="205" complete="9" expand="true">
+            <task id="294" name="(前期)" meeting="false" start="2018-05-07" duration="55" complete="33" expand="true">
+                <task id="295" name="要件管理" color="#000000" meeting="false" start="2018-05-07" duration="27" complete="53" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
+                    <depend id="307" type="2" difference="0" hardness="Strong"/>
+                    <task id="296" name="コンセプトシート作成" color="#8cb6ce" meeting="false" start="2018-05-07" duration="9" complete="100" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true"/>
+                    <task id="297" name="要求仕様の定義" color="#8cb6ce" meeting="false" start="2018-05-17" duration="8" complete="100" thirdDate="2018-05-17" thirdDate-constraint="0" expand="true"/>
+                    <task id="298" name="事前調査" meeting="false" start="2018-05-07" duration="16" complete="60" expand="true">
+                        <task id="299" name="必要技術の洗い出し" color="#8cb6ce" meeting="false" start="2018-05-07" duration="16" complete="60" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true"/>
+                    </task>
+                    <task id="300" name="仕様書作成" meeting="false" start="2018-05-21" duration="17" complete="0" expand="true">
+                        <task id="302" name="ユースケース記述" color="#8cb6ce" meeting="false" start="2018-05-21" duration="14" complete="0" thirdDate="2018-05-21" thirdDate-constraint="0" expand="true"/>
+                        <task id="303" name="ユースケース図" color="#8cb6ce" meeting="false" start="2018-06-07" duration="4" complete="0" thirdDate="2018-06-07" thirdDate-constraint="0" expand="true"/>
+                    </task>
                 </task>
-                <task id="114" name="事前調査" meeting="false" start="2018-05-07" duration="9" complete="70" expand="true">
-                    <task id="115" name="必要技術の洗い出し" color="#0000ff" meeting="false" start="2018-05-07" duration="9" complete="70" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true"/>
+                <task id="304" name="開発計画" meeting="false" start="2018-05-14" duration="6" complete="100" expand="true">
+                    <depend id="307" type="2" difference="0" hardness="Strong"/>
+                    <task id="305" name="開発環境検討" color="#8cb6ce" meeting="false" start="2018-05-14" duration="6" complete="100" thirdDate="2018-05-14" thirdDate-constraint="0" expand="true"/>
+                    <task id="306" name="仕様決定、作業見積もり" color="#8cb6ce" meeting="false" start="2018-05-21" duration="1" complete="100" thirdDate="2018-05-21" thirdDate-constraint="0" expand="true"/>
                 </task>
-                <task id="116" name="仕様書作成" color="#000000" meeting="false" start="2018-05-29" duration="14" complete="0" thirdDate="2018-05-23" thirdDate-constraint="0" expand="true">
-                    <task id="117" name="外部・内部仕様書作成" color="#0000ff" meeting="false" start="2018-05-29" duration="14" complete="0" thirdDate="2018-05-23" thirdDate-constraint="0" expand="true"/>
-                </task>
-                <task id="118" name="ソフトウェア見積もり" color="#0000ff" meeting="false" start="2018-05-23" duration="22" complete="0" thirdDate="2018-05-17" thirdDate-constraint="0" expand="true"/>
-            </task>
-            <task id="119" name="要件管理完了" color="#ff0000" meeting="true" start="2018-06-21" duration="0" complete="0" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true"/>
-            <task id="120" name="開発計画" meeting="false" start="2018-05-14" duration="8" complete="0" expand="true">
-                <depend id="109" type="2" difference="0" hardness="Strong"/>
-                <task id="121" name="開発環境検討" color="#0000ff" meeting="false" start="2018-05-14" duration="8" complete="0" thirdDate="2018-05-14" thirdDate-constraint="0" expand="true"/>
-                <task id="122" name="仕様決定、作業見積もり" meeting="false" start="2018-05-14" duration="1" complete="0" expand="true"/>
-            </task>
-            <task id="109" name="プロトタイプ1開発" color="#000000" meeting="false" start="2018-06-15" duration="28" complete="0" thirdDate="2018-06-15" thirdDate-constraint="0" expand="false">
-                <depend id="133" type="2" difference="0" hardness="Strong"/>
-                <task id="123" name="1システム開発" color="#000000" meeting="false" start="2018-06-15" duration="26" complete="0" thirdDate="2018-06-15" thirdDate-constraint="0" expand="false">
-                    <depend id="127" type="2" difference="0" hardness="Strong"/>
-                    <task id="124" name="1概略設計・システム設計" color="#0000ff" meeting="false" start="2018-06-15" duration="13" complete="0" thirdDate="2018-06-15" thirdDate-constraint="0" expand="true">
-                        <notes><![CDATA[
+                <task id="307" name="1プロトタイプ開発" color="#000000" meeting="false" start="2018-06-13" duration="27" complete="0" thirdDate="2018-06-12" thirdDate-constraint="0" expand="true">
+                    <task id="308" name="1システム開発" color="#000000" meeting="false" start="2018-06-13" duration="21" complete="0" thirdDate="2018-06-15" thirdDate-constraint="0" expand="true">
+                        <depend id="314" type="2" difference="0" hardness="Strong"/>
+                        <task id="309" name="1トップページ" color="#8cb6ce" meeting="false" start="2018-06-13" duration="5" complete="0" thirdDate="2018-06-12" thirdDate-constraint="0" expand="true"/>
+                        <task id="310" name="1DB設計" color="#8cb6ce" meeting="false" start="2018-06-13" duration="3" complete="0" thirdDate="2018-06-12" thirdDate-constraint="0" expand="true">
+                            <depend id="311" type="2" difference="0" hardness="Strong"/>
+                            <depend id="312" type="2" difference="0" hardness="Strong"/>
+                            <depend id="313" type="2" difference="0" hardness="Strong"/>
+                        </task>
+                        <task id="311" name="1新規登録" color="#8cb6ce" meeting="false" start="2018-06-18" duration="18" complete="0" thirdDate="2018-06-15" thirdDate-constraint="0" expand="true"/>
+                        <task id="312" name="1ログイン" color="#8cb6ce" meeting="false" start="2018-06-18" duration="18" complete="0" thirdDate="2018-06-14" thirdDate-constraint="0" expand="true">
+                            <notes><![CDATA[
 ]]></notes>
-                        <depend id="125" type="2" difference="0" hardness="Strong"/>
+                        </task>
+                        <task id="313" name="1ホームページ" color="#8cb6ce" meeting="false" start="2018-06-18" duration="18" complete="0" thirdDate="2018-06-15" thirdDate-constraint="0" expand="true"/>
                     </task>
-                    <task id="125" name="1詳細設計" color="#0000ff" meeting="false" start="2018-07-04" duration="13" complete="0" thirdDate="2018-06-15" thirdDate-constraint="0" expand="true"/>
-                    <task id="126" name="1画面デザイン" color="#0000ff" meeting="false" start="2018-06-15" duration="13" complete="0" thirdDate="2018-06-15" thirdDate-constraint="0" expand="true"/>
-                </task>
-                <task id="127" name="1テスト・評価" color="#000000" meeting="false" start="2018-07-23" duration="2" complete="0" thirdDate="2018-07-13" thirdDate-constraint="0" expand="false">
-                    <task id="128" name="1結合タスク" color="#0000ff" meeting="false" start="2018-07-23" duration="2" complete="0" thirdDate="2018-07-13" thirdDate-constraint="0" expand="true"/>
-                    <task id="129" name="1システムの評価" color="#0000ff" meeting="false" start="2018-07-23" duration="2" complete="0" thirdDate="2018-07-13" thirdDate-constraint="0" expand="true"/>
-                </task>
-                <task id="132" name="プロトタイプ1完成" color="#ff0000" meeting="true" start="2018-07-20" duration="0" complete="0" thirdDate="2018-07-20" thirdDate-constraint="0" expand="true"/>
-            </task>
-            <task id="133" name="プロトタイプ2開発" color="#000000" meeting="false" start="2018-07-25" duration="103" complete="0" thirdDate="2018-07-20" thirdDate-constraint="0" expand="false">
-                <depend id="173" type="2" difference="0" hardness="Strong"/>
-                <task id="139" name="2システム開発" meeting="false" start="2018-07-25" duration="2" complete="0" expand="false">
-                    <depend id="141" type="2" difference="0" hardness="Strong"/>
-                    <task id="164" name="2概略設計・システム設計" meeting="false" start="2018-07-25" duration="1" complete="0" expand="true">
-                        <depend id="177" type="2" difference="0" hardness="Strong"/>
+                    <task id="314" name="1テスト・評価" color="#000000" meeting="false" start="2018-07-12" duration="6" complete="0" thirdDate="2018-07-13" thirdDate-constraint="0" expand="true">
+                        <task id="315" name="1結合タスク" color="#8cb6ce" meeting="false" start="2018-07-12" duration="6" complete="0" thirdDate="2018-07-23" thirdDate-constraint="0" expand="true"/>
+                        <task id="316" name="1システムの評価" color="#8cb6ce" meeting="false" start="2018-07-12" duration="6" complete="0" thirdDate="2018-07-23" thirdDate-constraint="0" expand="true"/>
                     </task>
-                    <task id="177" name="2詳細設計" color="#8cb6ce" meeting="false" start="2018-07-26" duration="1" complete="0" thirdDate="2018-07-23" thirdDate-constraint="0" expand="true"/>
-                    <task id="165" name="2画面デザイン" meeting="false" start="2018-07-25" duration="1" complete="0" expand="true"/>
+                    <task id="317" name="1プロトタイプ完成予定" color="#ff0000" meeting="true" start="2018-07-19" duration="0" complete="0" thirdDate="2018-05-22" thirdDate-constraint="0" priority="4" expand="true"/>
                 </task>
-                <task id="141" name="2テスト・評価" color="#000000" meeting="false" start="2018-07-27" duration="1" complete="0" thirdDate="2018-07-25" thirdDate-constraint="0" expand="false">
-                    <task id="169" name="2結合タスク" meeting="false" start="2018-07-27" duration="1" complete="0" expand="true"/>
-                    <task id="179" name="2システムの評価" meeting="false" start="2018-07-27" duration="1" complete="0" expand="true"/>
+                <task id="318" name="学園祭当日" color="#ff0000" meeting="true" start="2018-07-23" duration="0" complete="0" thirdDate="2018-07-23" thirdDate-constraint="0" expand="true"/>
+            </task>
+            <task id="337" name="(後期)" meeting="false" start="2018-08-20" duration="129" complete="0" expand="true">
+                <task id="350" name="ユースケース記述" meeting="false" start="2018-08-20" duration="1" complete="0" expand="true"/>
+                <task id="351" name="ユースケース図" meeting="false" start="2018-08-20" duration="1" complete="0" expand="true"/>
+                <task id="347" name="作業見積もり" meeting="false" start="2018-08-20" duration="1" complete="0" expand="true"/>
+                <task id="341" name="2プロトタイプ開発" meeting="false" start="2018-08-20" duration="1" complete="0" expand="true">
+                    <task id="354" name="チャット" meeting="false" start="2018-08-20" duration="1" complete="0" expand="true"/>
+                    <task id="355" name="掲示板" meeting="false" start="2018-08-20" duration="1" complete="0" expand="true"/>
                 </task>
-                <task id="143" name="プロトタイプ2完成" color="#ff0000" meeting="true" start="2018-12-17" duration="0" complete="0" thirdDate="2018-07-20" thirdDate-constraint="0" expand="true"/>
-            </task>
-            <task id="173" name="3システム開発" color="#000000" meeting="false" start="2018-12-17" duration="2" complete="0" thirdDate="2018-12-17" thirdDate-constraint="0" expand="false">
-                <depend id="176" type="2" difference="0" hardness="Strong"/>
-                <task id="197" name="3概略設計・システム設計" meeting="false" start="2018-12-17" duration="1" complete="0" expand="true">
-                    <depend id="189" type="2" difference="0" hardness="Strong"/>
+                <task id="344" name="ドキュメント作成" meeting="false" start="2019-02-01" duration="10" complete="0" expand="true">
+                    <task id="345" name="プレゼン資料" meeting="false" start="2019-02-01" duration="10" complete="0" expand="true"/>
+                    <task id="346" name="ソフトウェアマニュアル" meeting="false" start="2019-02-01" duration="10" complete="0" expand="true"/>
                 </task>
-                <task id="189" name="3詳細設計" color="#8cb6ce" meeting="false" start="2018-12-18" duration="1" complete="0" thirdDate="2018-12-17" thirdDate-constraint="0" expand="true"/>
-                <task id="190" name="3画面デザイン" meeting="false" start="2018-12-17" duration="1" complete="0" expand="true"/>
             </task>
-            <task id="176" name="3テスト・評価" color="#000000" meeting="false" start="2019-01-10" duration="17" complete="0" thirdDate="2019-01-10" thirdDate-constraint="0" expand="false">
-                <task id="182" name="3結合タスク" color="#0000ff" meeting="false" start="2019-01-10" duration="17" complete="0" thirdDate="2019-01-10" thirdDate-constraint="0" expand="true"/>
-                <task id="192" name="3システムの評価" color="#0000ff" meeting="false" start="2019-01-10" duration="17" complete="0" thirdDate="2019-01-10" thirdDate-constraint="0" expand="true"/>
-                <task id="193" name="本番環境での動作" color="#0000ff" meeting="false" start="2019-01-10" duration="17" complete="0" thirdDate="2019-01-10" thirdDate-constraint="0" expand="true"/>
-                <task id="194" name="最終調整" color="#0000ff" meeting="false" start="2019-01-10" duration="17" complete="0" thirdDate="2019-01-10" thirdDate-constraint="0" expand="true"/>
-            </task>
-            <task id="171" name="グループウェア完成" color="#ff0000" meeting="true" start="2019-02-05" duration="0" complete="0" thirdDate="2018-05-01" thirdDate-constraint="0" expand="true"/>
-            <task id="184" name="ドキュメント作成" meeting="false" start="2019-02-05" duration="12" complete="0" expand="false">
-                <task id="186" name="プレゼン資料作成" color="#0000ff" meeting="false" start="2019-02-05" duration="12" complete="0" thirdDate="2019-02-05" thirdDate-constraint="0" expand="true"/>
-                <task id="187" name="ソフトウェアマニュアル" color="#0000ff" meeting="false" start="2019-02-05" duration="12" complete="0" thirdDate="2019-02-05" thirdDate-constraint="0" expand="true"/>
-            </task>
-            <task id="151" name="発表(プレゼンテーション)" color="#ff0000" meeting="true" start="2019-02-25" duration="0" complete="0" thirdDate="2019-02-25" thirdDate-constraint="0" expand="true"/>
+            <task id="321" name="卒研発表" color="#ff0000" meeting="true" start="2019-02-18" duration="0" complete="0" thirdDate="2018-05-07" thirdDate-constraint="0" priority="4" expand="true"/>
         </task>
     </tasks>
     <resources>
         <resource id="1" name="白方" function="Default:1" contacts="" phone=""/>
-        <resource id="0" name="本宮" function="Default:0" contacts="" phone=""/>
+        <resource id="0" name="本宮" function="SoftwareDevelopment:2" contacts="" phone=""/>
         <resource id="2" name="高橋" function="SoftwareDevelopment:4" contacts="" phone=""/>
         <resource id="3" name="越智" function="SoftwareDevelopment:9" contacts="" phone=""/>
         <resource id="4" name="久保" function="SoftwareDevelopment:2" contacts="" phone=""/>
     </resources>
-    <allocations>
-        <allocation task-id="209" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
-    </allocations>
+    <allocations/>
     <vacations/>
     <previous/>
     <roles roleset-name="Default"/>
