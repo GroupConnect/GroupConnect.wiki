@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2018-06-03" view-index="0" gantt-divider-location="625" resource-divider-location="300" version="2.8.7" locale="ja_JP">
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2018-05-13" view-index="0" gantt-divider-location="625" resource-divider-location="300" version="2.8.7" locale="ja_JP">
     <description/>
     <view zooming-state="default:6" id="gantt-chart">
         <field id="tpd3" name="名前" width="216" order="0"/>
@@ -38,9 +38,9 @@
             <taskproperty id="tpc0" name="実績開始日" type="custom" valuetype="text"/>
             <taskproperty id="tpc1" name="実績終了日" type="custom" valuetype="text"/>
         </taskproperties>
-        <task id="293" name="卒研グループウェア開発" color="#000000" meeting="false" start="2018-05-07" duration="205" complete="10" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
+        <task id="293" name="卒研グループウェア開発" color="#000000" meeting="false" start="2018-05-07" duration="205" complete="11" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
             <customproperty taskproperty-id="tpc0" value="18/05/07"/>
-            <task id="294" name="(前期)" color="#000000" meeting="false" start="2018-05-07" duration="54" complete="42" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
+            <task id="294" name="(前期)" color="#000000" meeting="false" start="2018-05-07" duration="54" complete="47" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
                 <customproperty taskproperty-id="tpc0" value="18/05/07"/>
                 <task id="295" name="要件管理" color="#000000" meeting="false" start="2018-05-07" duration="29" complete="93" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
                     <depend id="307" type="2" difference="0" hardness="Strong"/>
@@ -88,15 +88,19 @@
                             <customproperty taskproperty-id="tpc1" value="18/06/04"/>
                         </task>
                         <task id="458" name="ユースケース図" color="#8cb6ce" meeting="false" start="2018-06-08" duration="2" complete="0" thirdDate="2018-06-08" thirdDate-constraint="0" expand="true"/>
-                        <task id="462" name="モック作成" color="#8cb6ce" meeting="false" start="2018-06-08" duration="2" complete="10" thirdDate="2018-06-08" thirdDate-constraint="0" expand="true">
+                        <task id="462" name="モック作成" color="#8cb6ce" meeting="false" start="2018-06-08" duration="2" complete="20" thirdDate="2018-06-08" thirdDate-constraint="0" expand="true">
                             <customproperty taskproperty-id="tpc0" value="18/06/18"/>
                         </task>
                         <task id="465" name="シーケンス図" meeting="false" start="2018-06-11" duration="4" complete="0" expand="true"/>
                     </task>
                 </task>
-                <task id="307" name="プロトタイプフェーズ1開発" color="#000000" meeting="false" start="2018-06-15" duration="25" complete="0" thirdDate="2018-06-12" thirdDate-constraint="0" expand="true">
-                    <task id="308" name="1システム開発" color="#000000" meeting="false" start="2018-06-15" duration="21" complete="0" thirdDate="2018-06-15" thirdDate-constraint="0" expand="true">
+                <task id="307" name="プロトタイプフェーズ1開発" color="#000000" meeting="false" start="2018-06-15" duration="25" complete="3" thirdDate="2018-06-12" thirdDate-constraint="0" expand="true">
+                    <task id="308" name="1システム開発" color="#000000" meeting="false" start="2018-06-15" duration="21" complete="4" thirdDate="2018-06-15" thirdDate-constraint="0" expand="true">
                         <depend id="314" type="2" difference="0" hardness="Strong"/>
+                        <task id="476" name="基盤構築" color="#8cb6ce" meeting="false" start="2018-06-15" duration="3" complete="100" thirdDate="2018-06-21" thirdDate-constraint="0" expand="true">
+                            <customproperty taskproperty-id="tpc0" value="18/06/18"/>
+                            <customproperty taskproperty-id="tpc1" value="18/06/25"/>
+                        </task>
                         <task id="309" name="1トップページ" color="#8cb6ce" meeting="false" start="2018-06-15" duration="5" complete="0" thirdDate="2018-06-14" thirdDate-constraint="0" expand="true"/>
                         <task id="310" name="1DB設計" color="#8cb6ce" meeting="false" start="2018-06-15" duration="3" complete="0" thirdDate="2018-06-14" thirdDate-constraint="0" expand="true">
                             <depend id="311" type="2" difference="0" hardness="Strong"/>
@@ -116,12 +120,19 @@
                     </task>
                     <task id="317" name="1プロトタイプ完成予定" color="#ff0000" meeting="true" start="2018-07-19" duration="0" complete="0" thirdDate="2018-05-22" thirdDate-constraint="0" priority="4" expand="true"/>
                 </task>
-                <task id="467" name="プレゼンテーション作成" meeting="false" start="2018-06-18" duration="9" complete="0" expand="true">
-                    <task id="469" name="原稿作成" color="#8cb6ce" meeting="false" start="2018-06-18" duration="9" complete="0" thirdDate="2018-06-18" thirdDate-constraint="0" expand="true"/>
+                <task id="467" name="プレゼンテーション作成" meeting="false" start="2018-06-18" duration="9" complete="27" expand="true">
+                    <task id="472" name="スライド作成" color="#8cb6ce" meeting="false" start="2018-06-18" duration="9" complete="35" thirdDate="2018-05-14" thirdDate-constraint="0" expand="true">
+                        <customproperty taskproperty-id="tpc0" value="18/06/18"/>
+                    </task>
+                    <task id="469" name="原稿作成" color="#8cb6ce" meeting="false" start="2018-06-18" duration="9" complete="20" thirdDate="2018-06-18" thirdDate-constraint="0" expand="true">
+                        <customproperty taskproperty-id="tpc0" value="18/06/18"/>
+                    </task>
                 </task>
                 <task id="318" name="学園祭当日" color="#ff0000" meeting="true" start="2018-07-20" duration="0" complete="0" thirdDate="2018-07-23" thirdDate-constraint="0" expand="true"/>
             </task>
-            <task id="357" name="夏休み" color="#00ff00" meeting="false" start="2018-07-30" duration="15" complete="0" thirdDate="2018-07-30" thirdDate-constraint="0" expand="true"/>
+            <task id="357" name="夏休み" color="#00ff00" meeting="false" start="2018-07-30" duration="15" complete="0" thirdDate="2018-07-30" thirdDate-constraint="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value=""/>
+            </task>
             <task id="337" name="(後期)" meeting="false" start="2018-07-24" duration="148" complete="0" expand="true">
                 <task id="341" name="プロトタイプフェーズ2開発" meeting="false" start="2018-07-24" duration="20" complete="0" expand="true">
                     <task id="367" name="作業見積もり" meeting="false" start="2018-07-30" duration="3" complete="0" expand="true"/>
