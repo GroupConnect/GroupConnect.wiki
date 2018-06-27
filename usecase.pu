@@ -1,0 +1,82 @@
+@startuml usecase
+
+title ユースケース図
+
+actor :利用者: as used
+actor :ユーザー: as usr
+actor :参加メンバー: as member 
+actor :管理者: as admin
+
+package "GroupConnect" {
+    (発言) as speak
+    package "グループ" {
+        (グループ作成) as create_group
+        (メンバー確認) as member_group
+        (表示順変更) as change_order_group
+        package "グループ設定" {
+            (情報編集) as edit_group
+            (招待) as invite_group
+            (除名) as quit_group
+            (脱退) as exit_group
+            (権限設定) as authority_group
+            (グループ削除) as drop_group
+        }
+        package "掲示板" {
+            (掲示板作成) as create_board
+            (表示順変更) as change_order_board
+            (投稿) as post
+            (返信) as reply
+            (ダウンロード) as download_board
+            (投稿削除) as delete_post
+            package "掲示板設定" {
+                (情報編集) as edit_board
+                (招待) as invite_board
+                (除名) as quit_board
+                (脱退) as exit_board
+                (権限設定) as authority_board
+                (掲示板削除) as drop_board
+            }
+        }
+        package "ファイル共有" {
+            (アップロード) as upload_file
+            (ダウンロード) as download_file
+            (ファイル表示順変更) as change_order_file
+            (ファイル移動) as move_file
+            (ファイル削除) as delete_file
+            package "フォルダ" {
+                (フォルダ作成) as create_folder
+                (フォルダ名編集) as edit_folder
+                (フォルダ削除) as delete_folder
+            }
+        }
+    }
+    package "チャット" {
+        (送信) as send_chat
+        (ダウンロード) as download_chat
+        (発言検索) as search_chat
+        (発言削除) as delete_chat
+    }
+    package "アカウント" {
+        (名前変更) as rename_account
+        (アイコン変更) as icon_account
+        (プロフィール設定) as profile_account
+        (メール通知設定) as mail_account
+        (パスワード変更) as password_account
+        (退会) as exit_account
+    }
+    package "カレンダー" {
+        (表示形式変更) as change_format
+        (イベント作成) as create_event
+        (イベント確認) as check_event
+        (イベント編集) as edit_event
+        (イベント削除) as delete_event
+    }
+    package "ユーザ管理" {
+        (新規ユーザ登録) as entry
+        (ログイン) as login
+        (ログアウト) as logout
+    }
+}
+
+
+@enduml
