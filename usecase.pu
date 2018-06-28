@@ -1,17 +1,19 @@
 @startuml usecase
 
 title ユースケース図
+left to right direction
 
 actor :利用者: as used
-actor :ユーザー: as usr
-actor :参加メンバー: as member 
-actor :管理者: as admin
+actor :ユーザー: as user
 
 package "GroupConnect" {
     (発言) as speak
+    (ダウンロード) as download
     package "グループ" {
+        actor :管理者: as admin_group
+        actor :参加メンバー: as member_group
         (グループ作成) as create_group
-        (メンバー確認) as member_group
+        (メンバー確認) as check_member_group
         (表示順変更) as change_order_group
         package "グループ設定" {
             (情報編集) as edit_group
@@ -19,13 +21,15 @@ package "GroupConnect" {
             (除名) as quit_group
             (脱退) as exit_group
             (権限設定) as authority_group
-            (グループ削除) as drop_group
+            (グループ削除) as delete_group
         }
         package "掲示板" {
+            actor :管理者: as admin_board
+            actor :参加メンバー: as member_board
             (掲示板作成) as create_board
             (表示順変更) as change_order_board
-            (投稿) as post
-            (返信) as reply
+            (投稿) as post_board
+            (返信) as reply_board
             (ダウンロード) as download_board
             (投稿削除) as delete_post
             package "掲示板設定" {
@@ -34,7 +38,7 @@ package "GroupConnect" {
                 (除名) as quit_board
                 (脱退) as exit_board
                 (権限設定) as authority_board
-                (掲示板削除) as drop_board
+                (掲示板削除) as delete_board
             }
         }
         package "ファイル共有" {
@@ -56,6 +60,13 @@ package "GroupConnect" {
         (発言検索) as search_chat
         (発言削除) as delete_chat
     }
+    package "カレンダー" {
+        (表示形式変更) as change_format
+        (イベント作成) as create_event
+        (イベント確認) as check_event
+        (イベント編集) as edit_event
+        (イベント削除) as delete_event
+    }
     package "アカウント" {
         (名前変更) as rename_account
         (アイコン変更) as icon_account
@@ -64,13 +75,6 @@ package "GroupConnect" {
         (パスワード変更) as password_account
         (退会) as exit_account
     }
-    package "カレンダー" {
-        (表示形式変更) as change_format
-        (イベント作成) as create_event
-        (イベント確認) as check_event
-        (イベント編集) as edit_event
-        (イベント削除) as delete_event
-    }
     package "ユーザ管理" {
         (新規ユーザ登録) as entry
         (ログイン) as login
@@ -78,5 +82,68 @@ package "GroupConnect" {
     }
 }
 
+used -- entry
+user -- login
+user -- logout
+
+speak <|-- post_board
+speak <|-- send_chat
+
+download <|-- download_board
+download <|-- download_chat
+download <|-- download_file
+
+member_group -- create_group
+member_group -- check_member_group
+member_group -- change_order_group
+member_group -- edit_group
+member_group -- invite_group
+member_group -- exit_group
+
+admin_group -- quit_group
+admin_group -- authority_group
+admin_group -- delete_group
+
+create_board -- member_board 
+change_order_board -- member_board
+post_board -- member_board
+reply_board -- member_board
+download_board -- member_board
+delete_post -- member_board
+member_board -- edit_board
+member_board -- invite_board
+member_board -- exit_board
+
+admin_board -- quit_board
+admin_board -- authority_board
+admin_board -- delete_board
+
+upload_file -- member_group
+download_file -- member_group
+change_order_file -- member_group
+move_file -- member_group
+delete_file -- member_group
+
+create_folder -- member_group
+edit_folder -- member_group
+delete_folder -- member_group
+
+user -- send_chat
+user -- search_chat
+user -- download_chat
+user -- delete_chat
+
+user -- change_format
+user -- create_event
+user -- check_event
+user -- edit_event
+user -- delete_event
+
+user -- rename_account
+user -- icon_account
+user -- profile_account
+user -- mail_account
+user -- password_account
+user -- exit_account
 
 @enduml
