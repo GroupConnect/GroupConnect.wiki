@@ -1,0 +1,60 @@
+@startuml Class
+
+Class "カレンダー" as calendar {
+    id : int
+    calendar_id : int
+    group_id : int
+    event_list : event[]
+    updated_at : datetime
+    deleted_at : datetime or None
+}
+
+Class "イベント" as event {
+    id : int
+    title : String
+    description : String or None
+    date_time : datetime
+    all_day : Boolean
+    repeat : String
+    place : String or None
+    notice : String or None
+    release : Boolean or None
+    scheduled : Boolean
+    add_guest : String[]
+    authority_guest : Boolean[]
+    created_at : datetime
+    updated_at : datetime
+    deleted_at : datetime or None
+}
+
+Class "ファイル" as file {
+    id : int
+    file_name : String
+    file_path : String
+    folder_id : int or None
+    created_at : datetime
+    deleted_at : datetime or None
+}
+
+Class "フォルダ" as folder {
+    id : int
+    name : String
+    created_at : datetime
+}
+
+Class "チャット" as chat {
+    id : int
+    users : int[]
+    speek_list : speek[]
+    updated_at : datetime
+    deleted_at : datetime or None
+}
+
+Class "トーク" as speek {
+    id : int
+    text : String
+    created_at : datetime
+    deleted_ad : datetime or None
+}
+
+@enduml
