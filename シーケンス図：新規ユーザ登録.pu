@@ -1,6 +1,6 @@
-@startuml 新規登録
+@startuml 新規ユーザ登録
 
-title シーケンス：新規登録
+title シーケンス：新規ユーザ登録
 
 actor 利用者
 participant トップページ
