@@ -1,0 +1,94 @@
+@startuml class
+
+class "アカウント" as account {
+	- id: int
+	- name: string
+	- rome_name: string
+	- mailaddress: string
+	- password: string
+	- group_list: group[]
+	- icon: string
+	- introduction: string
+	- planmailpoint: string
+	- planmailtime: int
+	- newmailpoint: string
+	- newmailstoptime1: int
+	- newmailstoptime2: int
+	- noticeitem: string
+
+	+ profileedit()
+	+ passwordchange()
+	+ mailconfig()
+	+ unsubscribe()
+}
+
+class "グループ" as group{
+	- id: int
+	- members: member[]
+	- group_name: string
+	- icon: string
+	- createdate: datetime
+	- author: string
+	- membercount: int
+
+	+ informationedit()
+	+ groupdelete()
+}
+
+class "メンバー" as member {
+	- account_id: int
+	- name: string
+	- mailaddress: string
+	- authority: string
+
+	+ memberlist()
+	+ secession()
+	+ memberinvite()
+	+ memberexclude()
+	+ authorityconfig()
+}
+
+class 掲示板トップ {
+	+ createsignboard()
+	+ createcategory()
+	+ deletesignboard()
+}
+
+class "掲示板" as signboard {
+	- id: int
+	- group_id: id
+	- title: string
+	- category: string
+	- text: string
+
+	+ post()
+	+ reply()
+	+ setting()
+	+ post_delete()
+	+ invite()
+	+ exclude()
+	+ signboard_delete()
+}
+
+class "投稿" as post {
+	- id: int
+	- signboard_id: int
+	- text: string
+	- contributer: string
+	- posted: datetime
+	- readnumber: int
+
+	+ post_list()
+}
+
+class "既読状況" as situation {
+	- id: int
+	- post_id: int
+	- account_id: int
+	- readsituation: string
+
+	+ read_list()
+	+ unlead_list()
+}
+
+@enduml
