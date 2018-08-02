@@ -41,6 +41,7 @@ Class "ファイル" as File {
     -id : int
     -file_name : String
     -file_path : String
+    -group_id : int
     -folder_id : int or None
     -created_at : datetime
     -deleted_at : datetime or None
