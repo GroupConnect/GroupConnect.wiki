@@ -1,62 +1,62 @@
 @startuml class
 
-class "アカウント" as account {
+class "アカウント" as Account {
 	- id: int
 	- name: string
 	- rome_name: string
-	- mailaddress: string
+	- mail_address: string
 	- password: string
-	- group_list: group[]
+	- group_list: int[]
 	- icon: string
 	- introduction: string
-	- planmailpoint: string
-	- planmailtime: int
-	- newmailpoint: string
-	- newmailstoptime1: int
-	- newmailstoptime2: int
-	- noticeitem: string
+	- plan_mail_point: string
+	- plan_mail_time: int
+	- new_mail_point: string
+	- new_mail_stop_time1: int
+	- new_mail_stop_time2: int
+	- notice_item: string[]
 
-	+ profileedit()
-	+ passwordchange()
-	+ mailconfig()
+	+ profile_edit()
+	+ password_change()
+	+ mail_config()
 	+ unsubscribe()
 }
 
-class "グループ" as group{
+class "グループ" as Group{
 	- id: int
-	- members: member[]
+	- members: Member[]
 	- group_name: string
 	- icon: string
-	- createdate: datetime
-	- author: string
-	- membercount: int
+	- create_date: datetime
+	- author: int[]
+	- member_count: int
 
-	+ informationedit()
-	+ groupdelete()
+	+ information_edit()
+	+ group_delete()
 }
 
-class "メンバー" as member {
+class "メンバー" as Member {
 	- account_id: int
 	- name: string
-	- mailaddress: string
-	- authority: string
+	- mail_address: string
+	- authority: boolean
 
-	+ memberlist()
+	+ member_list()
 	+ secession()
-	+ memberinvite()
-	+ memberexclude()
-	+ authorityconfig()
+	+ member_invite()
+	+ member_exclude()
+	+ authority_config()
 }
 
-class 掲示板トップ {
-	+ createsignboard()
-	+ createcategory()
-	+ deletesignboard()
+class "掲示板トップ" as TopSignboard{
+	+ create_signboard()
+	+ create_category()
+	+ delete_signboard()
 }
 
-class "掲示板" as signboard {
+class "掲示板" as Signboard {
 	- id: int
-	- group_id: id
+	- group_id: int
 	- title: string
 	- category: string
 	- text: string
@@ -70,25 +70,121 @@ class "掲示板" as signboard {
 	+ signboard_delete()
 }
 
-class "投稿" as post {
+class "投稿" as Post {
 	- id: int
 	- signboard_id: int
 	- text: string
 	- contributer: string
 	- posted: datetime
-	- readnumber: int
+	- read_number: int
 
 	+ post_list()
 }
 
-class "既読状況" as situation {
+class "既読状況" as Situation {
 	- id: int
 	- post_id: int
 	- account_id: int
-	- readsituation: string
+	- read_situation: string
 
 	+ read_list()
 	+ unlead_list()
 }
+
+Class "カレンダー" as Calendar {
+    -id : int
+    -calendar_name : String
+    -group_id : int
+    -event_list : event[]
+    -updated_at : datetime
+    -deleted_at : datetime or None
+
+    +setter()
+    +getter()
+    +pull_event_list()
+    -sort_event_list()
+    +delete_calendar()
+}
+
+Class "イベント" as Event {
+    -id : int
+    -title : String
+    -description : String or None
+    -date_time : datetime
+    -all_day : Boolean
+    -repeat : String
+    -place : String or None
+    -notice : String or None
+    -release : Boolean or None
+    -scheduled : Boolean
+    -add_guest : String[]
+    -authority_guest : Boolean[]
+    -created_at : datetime
+    -updated_at : datetime
+    -deleted_at : datetime or None
+
+    +setter()
+    +getter()
+    -validation_datetime()
+}
+
+Class "ファイル" as File {
+    -id : int
+	-group_id : int
+    -file_name : String
+    -file_path : String
+    -folder_id : int or None
+    -created_at : datetime
+    -deleted_at : datetime or None
+
+    +setter()
+    +getter()
+}
+
+Class "フォルダ" as Folder {
+    -id : int
+    -name : String
+    -created_at : datetime
+
+    +setter()
+    +getter()
+}
+
+Class "チャット" as Chat {
+    -id : int
+    -users : int[]
+    -speek_list : speek[]
+    -updated_at : datetime
+    -deleted_at : datetime or None
+
+    +setter()
+    +getter()
+}
+
+Class "トーク" as Speek {
+    -id : int
+    -text : String
+    -created_at : datetime
+    -deleted_ad : datetime or None
+
+    +setter()
+    +getter()
+}
+
+Account o.. Group
+Account .o Chat
+Group *- Member
+Group *- TopSignboard
+Group *-- File
+Account -- Calendar
+Group -- Calendar
+TopSignboard <|.. Signboard
+Signboard o. Post
+Post *- Situation
+
+Calendar *--> Event
+File *--> Folder
+Chat *--> Speek
+
 
 @enduml
