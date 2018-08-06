@@ -93,7 +93,6 @@ class "既読状況" as Situation {
 
 Class "カレンダー" as Calendar {
     -id : int
-    -calendar_name : String
     -group_id : int
     -event_list : event[]
     -updated_at : datetime
