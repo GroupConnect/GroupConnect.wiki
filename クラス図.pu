@@ -170,20 +170,20 @@ Class "トーク" as Speek {
     +getter()
 }
 
-Account "1" o.. "0..n" Group
-Account "1" .o "0..n" Chat
+Account "1" o-- "0..*" Group
+Account "1" o- "0..*" Chat
 Group "1" *- "1..30" Member
-Group "1" *- "1" TopSignboard
-Group "1" *-- "0..n" File
+Group "1" - "1" TopSignboard
+Group "1" *-- "0..*" Folder
 Account "1" -- "1" Calendar
 Group "1" -- "1" Calendar
-TopSignboard "1" <|.. "0..n" Signboard
-Signboard "1" o.. "0..n" Post
+TopSignboard "1" <|.. "0..*" Signboard
+Signboard "1" *-- "0..*" Post
 Post "1" *-- "1..30" Situation
 
-Calendar "1" *--> "0..n" Event
-File "0..n" *--> "1" Folder
-Chat "1" *--> "0..n" Speek
+Calendar "1" *--> "0..*" Event
+File "0..*" <--* "1" Folder
+Chat "1" *--> "0..*" Speek
 
 
 @enduml
