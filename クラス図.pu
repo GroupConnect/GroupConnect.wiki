@@ -19,13 +19,11 @@ class "アカウント" as Account {
 	+ unsubscribe()
 }
 
-class "グループ" as Group{
+class "グループ" as Group {
 	- id: int
-	- members: Member[]
 	- group_name: string
 	- icon: string
 	- create_date: datetime
-	- author: int[]
 
 	+ information_edit()
 	+ group_delete()
