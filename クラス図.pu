@@ -130,7 +130,7 @@ Class "イベント" as Event {
 Class "ファイル" as File {
     -id : int
 	-group_id : int
-    -file_name : String
+    -file_name : String or None
     -file_path : String
     -folder_id : int or None
     -created_at : datetime
@@ -151,8 +151,8 @@ Class "フォルダ" as Folder {
 
 Class "チャット" as Chat {
     -id : int
-    -users : int[]
-    -speek_list : speek[]
+	-sender_id : int
+	-receiver_id : int
     -updated_at : datetime
     -deleted_at : datetime or None
 
@@ -160,8 +160,9 @@ Class "チャット" as Chat {
     +getter()
 }
 
-Class "トーク" as Speek {
+Class "トーク" as Talk {
     -id : int
+	-chat_id : int
     -text : String
     -created_at : datetime
     -deleted_ad : datetime or None
@@ -183,7 +184,7 @@ Post "1" *-- "1..30" Situation
 
 Calendar "1" *--> "0..*" Event
 File "0..*" <--* "1" Folder
-Chat "1" *--> "0..*" Speek
+Chat "1" *--> "0..*" Talk
 
 
 @enduml
