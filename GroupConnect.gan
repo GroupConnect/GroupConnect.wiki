@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2018-06-01" view-index="0" gantt-divider-location="625" resource-divider-location="300" version="2.8.7" locale="ja_JP">
+<?xml version="1.0" encoding="UTF-8"?><project name="Untitled Gantt Project" company="" webLink="http://" view-date="2018-09-01" view-index="0" gantt-divider-location="625" resource-divider-location="300" version="2.8.7" locale="ja_JP">
     <description/>
     <view zooming-state="default:8" id="gantt-chart">
         <field id="tpd3" name="名前" width="216" order="0"/>
@@ -6,7 +6,7 @@
         <field id="tpd5" name="終了日" width="95" order="2"/>
         <field id="tpc0" name="実績開始日" width="100" order="3"/>
         <field id="tpc1" name="実績終了日" width="99" order="4"/>
-        <option id="color.recent"><![CDATA[#00ff00 #ff0000 #000000 #0000ff]]></option>
+        <option id="color.recent"><![CDATA[#ff3333 #00ff00 #ff0000 #000000 #0000ff]]></option>
     </view>
     <view id="resource-table">
         <field id="0" name="名前" width="210" order="0"/>
@@ -38,10 +38,10 @@
             <taskproperty id="tpc0" name="実績開始日" type="custom" valuetype="text"/>
             <taskproperty id="tpc1" name="実績終了日" type="custom" valuetype="text"/>
         </taskproperties>
-        <task id="293" name="卒研グループウェア開発" color="#000000" meeting="false" start="2018-05-07" duration="210" complete="40" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
-            <customproperty taskproperty-id="tpc0" value="18/05/07"/>
-            <task id="294" name="(前期)" color="#000000" meeting="false" start="2018-05-07" duration="111" complete="95" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value="18/05/07"/>
+        <task id="293" name="卒研グループウェア開発" color="#000000" meeting="false" start="2018-05-07" duration="210" complete="63" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
+            <customproperty taskproperty-id="tpc0" value=""/>
+            <task id="294" name="(前期)" color="#000000" meeting="false" start="2018-05-07" duration="111" complete="98" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
+                <customproperty taskproperty-id="tpc0" value=""/>
                 <task id="295" name="要件管理" color="#000000" meeting="false" start="2018-05-07" duration="85" complete="100" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
                     <depend id="307" type="2" difference="0" hardness="Strong"/>
                     <task id="296" name="コンセプトシート作成" color="#8cb6ce" meeting="false" start="2018-05-07" duration="9" complete="100" thirdDate="2018-05-07" thirdDate-constraint="0" expand="true">
@@ -109,7 +109,7 @@
                         </task>
                     </task>
                 </task>
-                <task id="307" name="プロトタイプフェーズ1開発" color="#000000" meeting="false" start="2018-09-04" duration="25" complete="84" thirdDate="2018-06-12" thirdDate-constraint="0" expand="true">
+                <task id="307" name="プロトタイプフェーズ1開発" color="#000000" meeting="false" start="2018-09-04" duration="25" complete="96" thirdDate="2018-06-12" thirdDate-constraint="0" expand="true">
                     <task id="308" name="1システム開発" color="#000000" meeting="false" start="2018-09-04" duration="21" complete="100" thirdDate="2018-06-15" thirdDate-constraint="0" expand="true">
                         <depend id="314" type="2" difference="0" hardness="Strong"/>
                         <task id="476" name="基盤構築" color="#8cb6ce" meeting="false" start="2018-09-04" duration="3" complete="100" thirdDate="2018-06-21" thirdDate-constraint="0" expand="true">
@@ -142,16 +142,20 @@
                             <customproperty taskproperty-id="tpc1" value="18/11/30"/>
                         </task>
                     </task>
-                    <task id="314" name="1テスト・評価" color="#000000" meeting="false" start="2018-10-03" duration="4" complete="22" thirdDate="2018-07-13" thirdDate-constraint="0" expand="true">
+                    <task id="314" name="1テスト・評価" color="#000000" meeting="false" start="2018-10-03" duration="4" complete="100" thirdDate="2018-07-13" thirdDate-constraint="0" expand="true">
                         <customproperty taskproperty-id="tpc1" value=""/>
-                        <task id="315" name="1結合タスク" color="#8cb6ce" meeting="false" start="2018-10-03" duration="4" complete="40" thirdDate="2018-10-03" thirdDate-constraint="0" expand="true">
+                        <task id="315" name="1結合タスク" color="#8cb6ce" meeting="false" start="2018-10-03" duration="4" complete="100" thirdDate="2018-10-03" thirdDate-constraint="0" expand="true">
                             <customproperty taskproperty-id="tpc0" value="18/12/01"/>
+                            <customproperty taskproperty-id="tpc1" value="18/12/02"/>
                         </task>
-                        <task id="316" name="1システムの評価" color="#8cb6ce" meeting="false" start="2018-10-03" duration="3" complete="0" thirdDate="2018-07-16" thirdDate-constraint="0" expand="true"/>
+                        <task id="316" name="1システムの評価" color="#8cb6ce" meeting="false" start="2018-10-03" duration="3" complete="100" thirdDate="2018-10-03" thirdDate-constraint="0" expand="true">
+                            <customproperty taskproperty-id="tpc0" value="18/12/02"/>
+                            <customproperty taskproperty-id="tpc1" value="18/12/03"/>
+                        </task>
                     </task>
                     <task id="317" name="1プロトタイプ完成予定" color="#ff0000" meeting="true" start="2018-09-04" duration="0" complete="0" thirdDate="2018-05-22" thirdDate-constraint="0" priority="4" expand="true"/>
                 </task>
-                <task id="467" name="前期プレゼンテーション作成" color="#000000" meeting="false" start="2018-06-18" duration="9" complete="100" thirdDate="2018-06-18" thirdDate-constraint="0" expand="false">
+                <task id="467" name="前期プレゼンテーション作成" color="#000000" meeting="false" start="2018-06-18" duration="9" complete="100" thirdDate="2018-06-18" thirdDate-constraint="0" expand="true">
                     <task id="472" name="スライド作成" color="#8cb6ce" meeting="false" start="2018-06-18" duration="9" complete="100" thirdDate="2018-06-18" thirdDate-constraint="0" expand="true">
                         <customproperty taskproperty-id="tpc0" value="18/06/18"/>
                         <customproperty taskproperty-id="tpc1" value="18/07/17"/>
@@ -163,26 +167,47 @@
                 </task>
                 <task id="318" name="学園祭当日" color="#ff0000" meeting="true" start="2018-07-20" duration="0" complete="0" thirdDate="2018-07-23" thirdDate-constraint="0" expand="true"/>
             </task>
-            <task id="357" name="夏休み" color="#00ff00" meeting="false" start="2018-07-30" duration="15" complete="0" thirdDate="2018-07-30" thirdDate-constraint="0" expand="true">
-                <customproperty taskproperty-id="tpc0" value=""/>
-            </task>
-            <task id="337" name="(後期)" meeting="false" start="2018-08-20" duration="135" complete="0" expand="true">
-                <task id="341" name="プロトタイプフェーズ2開発" meeting="false" start="2018-10-08" duration="24" complete="5" expand="true">
-                    <task id="367" name="作業見積もり" meeting="false" start="2018-10-08" duration="3" complete="0" expand="true"/>
-                    <task id="368" name="システム開発" meeting="false" start="2018-10-10" duration="15" complete="10" expand="true">
-                        <task id="370" name="掲示板" color="#8cb6ce" meeting="false" start="2018-10-10" duration="15" complete="10" thirdDate="2018-10-10" thirdDate-constraint="0" expand="true">
-                            <customproperty taskproperty-id="tpc0" value="18/11/16"/>
+            <task id="337" name="(後期)" meeting="false" start="2018-10-10" duration="98" complete="24" expand="true">
+                <task id="341" name="プロトタイプフェーズ2開発" meeting="false" start="2018-10-10" duration="22" complete="90" expand="true">
+                    <task id="368" name="システム開発" meeting="false" start="2018-10-10" duration="15" complete="100" expand="true">
+                        <task id="370" name="掲示板中身" color="#8cb6ce" meeting="false" start="2018-10-10" duration="15" complete="100" thirdDate="2018-10-10" thirdDate-constraint="0" expand="true">
+                            <depend id="373" type="2" difference="0" hardness="Strong"/>
+                            <customproperty taskproperty-id="tpc0" value="18/12/18"/>
+                            <customproperty taskproperty-id="tpc1" value="19/02/14"/>
+                        </task>
+                        <task id="491" name="掲示板一覧" color="#8cb6ce" meeting="false" start="2018-10-10" duration="15" complete="100" thirdDate="2018-10-10" thirdDate-constraint="0" expand="true">
+                            <depend id="373" type="2" difference="0" hardness="Strong"/>
+                            <customproperty taskproperty-id="tpc0" value="18/12/18"/>
+                            <customproperty taskproperty-id="tpc1" value="19/02/04"/>
+                        </task>
+                        <task id="489" name="アカウント設定" color="#8cb6ce" meeting="false" start="2018-10-10" duration="15" complete="100" thirdDate="2018-10-10" thirdDate-constraint="0" expand="true">
+                            <depend id="373" type="2" difference="0" hardness="Strong"/>
+                            <customproperty taskproperty-id="tpc0" value="18/11/10"/>
+                            <customproperty taskproperty-id="tpc1" value="18/02/13"/>
+                        </task>
+                        <task id="480" name="グループ" color="#8cb6ce" meeting="false" start="2018-10-10" duration="15" complete="100" thirdDate="2018-10-10" thirdDate-constraint="0" expand="true">
+                            <depend id="373" type="2" difference="0" hardness="Strong"/>
+                            <customproperty taskproperty-id="tpc0" value="18/11/10"/>
+                            <customproperty taskproperty-id="tpc1" value="19/02/06"/>
                         </task>
                     </task>
-                    <task id="371" name="テスト・評価" meeting="false" start="2018-10-30" duration="8" complete="0" expand="true">
-                        <task id="373" name="2結合タスク" meeting="false" start="2018-10-30" duration="5" complete="0" expand="true"/>
+                    <task id="371" name="テスト・評価" meeting="false" start="2018-10-31" duration="7" complete="83" expand="true">
+                        <task id="373" name="2結合タスク" color="#8cb6ce" meeting="false" start="2018-10-31" duration="5" complete="100" thirdDate="2018-10-30" thirdDate-constraint="0" expand="true">
+                            <customproperty taskproperty-id="tpc0" value="19/02/06"/>
+                            <customproperty taskproperty-id="tpc1" value="19/02/15"/>
+                        </task>
                         <task id="374" name="2システムの評価" meeting="false" start="2018-11-08" duration="1" complete="0" expand="true"/>
                     </task>
                     <task id="381" name="プロトタイプ2完成予定" color="#ff0000" meeting="true" start="2018-11-08" duration="0" complete="0" thirdDate="2018-05-01" thirdDate-constraint="0" expand="true"/>
                 </task>
-                <task id="382" name="プロトタイプフェーズ3開発" meeting="false" start="2018-10-22" duration="90" complete="0" expand="true">
+                <task id="344" name="ドキュメント作成" meeting="false" start="2019-02-01" duration="10" complete="100" expand="true">
+                    <task id="345" name="スライド作成" color="#8cb6ce" meeting="false" start="2019-02-01" duration="10" complete="100" thirdDate="2019-02-01" thirdDate-constraint="0" expand="true">
+                        <customproperty taskproperty-id="tpc0" value="19/02/04"/>
+                        <customproperty taskproperty-id="tpc1" value="19/02/17"/>
+                    </task>
+                </task>
+                <task id="382" name="プロトタイプフェーズ3開発" meeting="false" start="2018-10-22" duration="90" complete="0" expand="false">
                     <task id="390" name="システム開発" meeting="false" start="2018-11-08" duration="77" complete="0" expand="true">
-                        <task id="393" name="電子メール送信" meeting="false" start="2018-11-08" duration="45" complete="0" expand="true"/>
                         <task id="391" name="ファイル共有" meeting="false" start="2018-11-08" duration="45" complete="0" expand="true"/>
                         <task id="401" name="チャット" meeting="false" start="2019-01-21" duration="25" complete="0" expand="true"/>
                         <task id="392" name="スケジュール管理" color="#8cb6ce" meeting="false" start="2019-01-21" duration="25" complete="0" thirdDate="2018-09-03" thirdDate-constraint="0" expand="true"/>
@@ -193,16 +218,8 @@
                         <task id="395" name="3システムの評価" meeting="false" start="2018-12-13" duration="2" complete="0" expand="true"/>
                     </task>
                 </task>
-                <task id="411" name="冬休み" color="#00ff00" meeting="false" start="2018-12-17" duration="15" complete="0" thirdDate="2018-12-17" thirdDate-constraint="0" expand="true"/>
-                <task id="412" name="国家試験対策" color="#00ff00" meeting="false" start="2018-08-20" duration="45" complete="0" thirdDate="2018-08-20" thirdDate-constraint="0" expand="true"/>
-                <task id="397" name="運用テスト" meeting="false" start="2019-01-08" duration="11" complete="0" expand="true"/>
-                <task id="344" name="ドキュメント作成" meeting="false" start="2019-02-01" duration="10" complete="0" expand="true">
-                    <task id="345" name="プレゼン資料" meeting="false" start="2019-02-01" duration="10" complete="0" expand="true"/>
-                    <task id="400" name="技術仕様書" meeting="false" start="2019-02-01" duration="10" complete="0" expand="true"/>
-                    <task id="346" name="ソフトウェアマニュアル" meeting="false" start="2019-02-01" duration="10" complete="0" expand="true"/>
-                </task>
             </task>
-            <task id="321" name="冬休み" color="#ff0000" meeting="true" start="2019-02-18" duration="0" complete="0" thirdDate="2018-05-07" thirdDate-constraint="0" priority="4" expand="true"/>
+            <task id="492" name="卒研発表当日" color="#ff3333" meeting="true" start="2019-02-19" duration="0" complete="0" thirdDate="2018-12-03" thirdDate-constraint="0" expand="true"/>
         </task>
     </tasks>
     <resources>
@@ -226,6 +243,9 @@
         <allocation task-id="311" resource-id="1" function="Default:1" responsible="false" load="100.0"/>
         <allocation task-id="458" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
         <allocation task-id="469" resource-id="1" function="Default:1" responsible="true" load="50.0"/>
+        <allocation task-id="491" resource-id="1" function="Default:1" responsible="true" load="50.0"/>
+        <allocation task-id="345" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
+        <allocation task-id="472" resource-id="1" function="Default:1" responsible="true" load="100.0"/>
         <allocation task-id="296" resource-id="0" function="SoftwareDevelopment:2" responsible="false" load="50.0"/>
         <allocation task-id="454" resource-id="0" function="SoftwareDevelopment:2" responsible="false" load="100.0"/>
         <allocation task-id="297" resource-id="0" function="SoftwareDevelopment:2" responsible="false" load="20.0"/>
@@ -239,6 +259,9 @@
         <allocation task-id="312" resource-id="0" function="SoftwareDevelopment:2" responsible="false" load="100.0"/>
         <allocation task-id="458" resource-id="0" function="SoftwareDevelopment:2" responsible="false" load="100.0"/>
         <allocation task-id="469" resource-id="0" function="SoftwareDevelopment:2" responsible="false" load="50.0"/>
+        <allocation task-id="480" resource-id="0" function="SoftwareDevelopment:2" responsible="true" load="80.0"/>
+        <allocation task-id="491" resource-id="0" function="SoftwareDevelopment:2" responsible="false" load="30.0"/>
+        <allocation task-id="373" resource-id="0" function="SoftwareDevelopment:2" responsible="true" load="100.0"/>
         <allocation task-id="299" resource-id="2" function="SoftwareDevelopment:4" responsible="false" load="25.0"/>
         <allocation task-id="454" resource-id="2" function="SoftwareDevelopment:4" responsible="false" load="100.0"/>
         <allocation task-id="297" resource-id="2" function="SoftwareDevelopment:4" responsible="false" load="20.0"/>
@@ -250,6 +273,7 @@
         <allocation task-id="311" resource-id="2" function="SoftwareDevelopment:4" responsible="true" load="100.0"/>
         <allocation task-id="458" resource-id="2" function="SoftwareDevelopment:4" responsible="false" load="100.0"/>
         <allocation task-id="309" resource-id="2" function="SoftwareDevelopment:4" responsible="false" load="100.0"/>
+        <allocation task-id="489" resource-id="2" function="SoftwareDevelopment:4" responsible="true" load="80.0"/>
         <allocation task-id="299" resource-id="3" function="SoftwareDevelopment:9" responsible="false" load="25.0"/>
         <allocation task-id="454" resource-id="3" function="SoftwareDevelopment:9" responsible="false" load="100.0"/>
         <allocation task-id="297" resource-id="3" function="SoftwareDevelopment:9" responsible="false" load="20.0"/>
@@ -261,6 +285,10 @@
         <allocation task-id="312" resource-id="3" function="SoftwareDevelopment:9" responsible="true" load="100.0"/>
         <allocation task-id="458" resource-id="3" function="SoftwareDevelopment:9" responsible="false" load="100.0"/>
         <allocation task-id="309" resource-id="3" function="SoftwareDevelopment:9" responsible="false" load="100.0"/>
+        <allocation task-id="480" resource-id="3" function="SoftwareDevelopment:9" responsible="false" load="20.0"/>
+        <allocation task-id="489" resource-id="3" function="SoftwareDevelopment:9" responsible="false" load="20.0"/>
+        <allocation task-id="491" resource-id="3" function="SoftwareDevelopment:9" responsible="false" load="20.0"/>
+        <allocation task-id="370" resource-id="3" function="SoftwareDevelopment:9" responsible="false" load="20.0"/>
         <allocation task-id="299" resource-id="4" function="SoftwareDevelopment:2" responsible="false" load="50.0"/>
         <allocation task-id="450" resource-id="4" function="SoftwareDevelopment:2" responsible="true" load="100.0"/>
         <allocation task-id="454" resource-id="4" function="SoftwareDevelopment:2" responsible="false" load="100.0"/>
@@ -272,6 +300,7 @@
         <allocation task-id="313" resource-id="4" function="SoftwareDevelopment:2" responsible="true" load="100.0"/>
         <allocation task-id="458" resource-id="4" function="SoftwareDevelopment:2" responsible="false" load="100.0"/>
         <allocation task-id="310" resource-id="4" function="SoftwareDevelopment:2" responsible="false" load="100.0"/>
+        <allocation task-id="370" resource-id="4" function="SoftwareDevelopment:2" responsible="true" load="80.0"/>
     </allocations>
     <vacations/>
     <previous/>
